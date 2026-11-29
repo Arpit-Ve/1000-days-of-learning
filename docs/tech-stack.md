@@ -3170,3 +3170,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Worth adopting
 
 ---
+
+## 2026-11-29 — caching strategies
+
+**Evaluation:**
+
+✅ Pros:
+- Scalable
+- Active community
+
+⚠️ Cons:
+- Limited ecosystem
+- Verbose syntax
+
+**Verdict:** Worth adopting
+
+---
