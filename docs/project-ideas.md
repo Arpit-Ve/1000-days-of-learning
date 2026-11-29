@@ -2598,3 +2598,16 @@ Brainstorming log for future development projects.
 **Priority:** Medium
 
 ---
+
+## 2026-11-29 — JSON formatter tool
+
+**Concept:** Build a JSON formatter tool with modern tooling.
+
+**Planned Features:**
+- [ ] Real-time data synchronization
+- [ ] Responsive mobile-first design
+- [ ] Performance monitoring
+
+**Priority:** Medium
+
+---
