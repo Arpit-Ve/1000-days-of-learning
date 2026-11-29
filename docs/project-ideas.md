@@ -2611,3 +2611,18 @@ Brainstorming log for future development projects.
 **Priority:** Medium
 
 ---
+
+## 2026-11-29 — real-time collaboration tool
+
+**Concept:** Build a real-time collaboration tool with modern tooling.
+
+**Planned Features:**
+- [ ] CI/CD pipeline setup
+- [ ] Analytics dashboard
+- [ ] User authentication & profiles
+- [ ] Notification system
+- [ ] Database integration
+
+**Priority:** Medium
+
+---
