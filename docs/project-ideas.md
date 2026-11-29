@@ -2626,3 +2626,19 @@ Brainstorming log for future development projects.
 **Priority:** Medium
 
 ---
+
+## 2026-11-29 — CLI task manager
+
+**Concept:** Build a CLI task manager with modern tooling.
+
+**Planned Features:**
+- [ ] CI/CD pipeline setup
+- [ ] Export & import features
+- [ ] Dark mode support
+- [ ] User authentication & profiles
+- [ ] Analytics dashboard
+- [ ] Real-time data synchronization
+
+**Priority:** High
+
+---
