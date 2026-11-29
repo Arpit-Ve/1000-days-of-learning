@@ -2642,3 +2642,16 @@ Brainstorming log for future development projects.
 **Priority:** High
 
 ---
+
+## 2026-11-29 — kanban board
+
+**Concept:** Build a kanban board with modern tooling.
+
+**Planned Features:**
+- [ ] Search functionality
+- [ ] User authentication & profiles
+- [ ] Responsive mobile-first design
+
+**Priority:** Low
+
+---
