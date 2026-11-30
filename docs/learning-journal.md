@@ -1792,3 +1792,11 @@ _Logged at 12:03 PM_
 - Noted areas that need deeper investigation
 
 ---
+
+## 2026-11-30 — system design patterns
+_Logged at 12:41 PM_
+
+- Connected this topic to previous learnings
+- Identified practical applications for current projects
+
+---
