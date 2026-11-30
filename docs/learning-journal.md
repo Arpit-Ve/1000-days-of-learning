@@ -1782,3 +1782,13 @@ _Logged at 09:26 PM_
 - Explored key concepts around service mesh patterns
 
 ---
+
+## 2026-11-30 — message queues & event-driven design
+_Logged at 12:03 PM_
+
+- Identified practical applications for current projects
+- Connected this topic to previous learnings
+- Explored key concepts around message queues & event-driven design
+- Noted areas that need deeper investigation
+
+---
