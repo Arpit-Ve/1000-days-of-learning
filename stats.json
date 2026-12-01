@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T13:21:27.502Z",
-  "totalEntries": 884,
+  "generated": "2026-12-01T13:21:31.224Z",
+  "totalEntries": 885,
   "topicsExplored": [
     "system design patterns",
     "microservices architecture",
@@ -8,13 +8,7 @@
     "API design best practices",
     "authentication & authorization",
     "CI/CD pipelines",
-    "containerization with Docker",
-    "Kubernetes orchestration",
-    "serverless computing",
-    "GraphQL vs REST",
-    "WebSocket real-time communication",
-    "caching strategies",
-    "message queues & event-driven design"
+    "containerization with Docker"
   ],
   "activeDays": 60,
   "lastUpdate": "2026-12-01",
