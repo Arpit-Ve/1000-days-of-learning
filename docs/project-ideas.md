@@ -2671,3 +2671,18 @@ Brainstorming log for future development projects.
 **Priority:** Low
 
 ---
+
+## 2026-12-01 — portfolio site generator
+
+**Concept:** Build a portfolio site generator with modern tooling.
+
+**Planned Features:**
+- [ ] Real-time data synchronization
+- [ ] Export & import features
+- [ ] Responsive mobile-first design
+- [ ] Performance monitoring
+- [ ] REST API backend
+
+**Priority:** High
+
+---
