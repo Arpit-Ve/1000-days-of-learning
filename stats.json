@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-30T06:33:18.751Z",
-  "totalEntries": 858,
+  "generated": "2026-12-01T13:21:27.502Z",
+  "totalEntries": 884,
   "topicsExplored": [
     "system design patterns",
     "microservices architecture",
@@ -11,9 +11,12 @@
     "containerization with Docker",
     "Kubernetes orchestration",
     "serverless computing",
-    "GraphQL vs REST"
+    "GraphQL vs REST",
+    "WebSocket real-time communication",
+    "caching strategies",
+    "message queues & event-driven design"
   ],
-  "activeDays": 59,
-  "lastUpdate": "2026-11-30",
-  "streak": 6
+  "activeDays": 60,
+  "lastUpdate": "2026-12-01",
+  "streak": 7
 }
