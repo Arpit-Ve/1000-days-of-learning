@@ -1989,3 +1989,15 @@ High-level recaps of weekly development activity.
 - message queues & event-driven design
 
 ---
+
+## Week of 2026-12-01
+
+### Highlights
+- Resolved critical production bug
+- Deployed new version to production
+
+### Focus Areas Next Week
+- security best practices
+- React internals
+
+---
