@@ -1828,3 +1828,11 @@ _Logged at 12:59 PM_
 - Connected this topic to previous learnings
 
 ---
+
+## 2026-12-02 — data visualization techniques
+_Logged at 01:59 PM_
+
+- Noted areas that need deeper investigation
+- Connected this topic to previous learnings
+
+---
