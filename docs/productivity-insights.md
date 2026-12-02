@@ -759,3 +759,8 @@ Curated developer productivity tips and reflections.
 > Monitoring dashboards should display actionable metrics, not vanity numbers.
 
 ---
+
+### 2026-12-02
+> API versioning from day one saves months of backward-compatibility headaches.
+
+---
