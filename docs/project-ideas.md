@@ -2686,3 +2686,17 @@ Brainstorming log for future development projects.
 **Priority:** High
 
 ---
+
+## 2026-12-02 — JSON formatter tool
+
+**Concept:** Build a JSON formatter tool with modern tooling.
+
+**Planned Features:**
+- [ ] CI/CD pipeline setup
+- [ ] Performance monitoring
+- [ ] Responsive mobile-first design
+- [ ] User authentication & profiles
+
+**Priority:** Medium
+
+---
