@@ -784,3 +784,8 @@ Curated developer productivity tips and reflections.
 > Load testing before launch prevents embarrassing production outages.
 
 ---
+
+### 2026-12-02
+> Deep work sessions of 90 minutes maximize cognitive output — schedule focused blocks.
+
+---
