@@ -3219,3 +3219,20 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Recommended for side projects
 
 ---
+
+## 2026-12-02 — performance profiling
+
+**Evaluation:**
+
+✅ Pros:
+- Easy to learn
+- Scalable
+- Good performance
+
+⚠️ Cons:
+- Complex setup
+- Verbose syntax
+
+**Verdict:** Recommended for side projects
+
+---
