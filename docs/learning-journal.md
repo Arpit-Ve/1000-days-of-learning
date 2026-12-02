@@ -1818,3 +1818,13 @@ _Logged at 11:40 PM_
 - Connected this topic to previous learnings
 
 ---
+
+## 2026-12-02 — React internals
+_Logged at 12:59 PM_
+
+- Identified practical applications for current projects
+- Noted areas that need deeper investigation
+- Explored key concepts around React internals
+- Connected this topic to previous learnings
+
+---
