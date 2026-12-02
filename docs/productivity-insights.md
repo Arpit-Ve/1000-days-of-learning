@@ -799,3 +799,8 @@ Curated developer productivity tips and reflections.
 > Using meaningful variable names eliminates the need for most inline comments.
 
 ---
+
+### 2026-12-03
+> Pair programming accelerates onboarding and knowledge transfer significantly.
+
+---
