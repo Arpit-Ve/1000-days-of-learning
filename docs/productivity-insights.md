@@ -769,3 +769,8 @@ Curated developer productivity tips and reflections.
 > Code reviews done within 24 hours have 40% fewer follow-up iterations.
 
 ---
+
+### 2026-12-02
+> Using linters and formatters eliminates 90% of style-related code review comments.
+
+---
