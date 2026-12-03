@@ -2700,3 +2700,19 @@ Brainstorming log for future development projects.
 **Priority:** Medium
 
 ---
+
+## 2026-12-03 — personal finance tracker
+
+**Concept:** Build a personal finance tracker with modern tooling.
+
+**Planned Features:**
+- [ ] Notification system
+- [ ] Dark mode support
+- [ ] User authentication & profiles
+- [ ] Database integration
+- [ ] Responsive mobile-first design
+- [ ] Analytics dashboard
+
+**Priority:** Low
+
+---
