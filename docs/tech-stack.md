@@ -3267,3 +3267,20 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Recommended for side projects
 
 ---
+
+## 2026-12-03 — database indexing strategies
+
+**Evaluation:**
+
+✅ Pros:
+- Scalable
+- Good performance
+- Active community
+
+⚠️ Cons:
+- Heavy bundle size
+- Steep learning curve
+
+**Verdict:** Use cautiously
+
+---
