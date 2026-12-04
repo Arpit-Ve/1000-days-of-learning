@@ -814,3 +814,8 @@ Curated developer productivity tips and reflections.
 > Using linters and formatters eliminates 90% of style-related code review comments.
 
 ---
+
+### 2026-12-04
+> Documentation written during development is 3x more accurate than retrospective docs.
+
+---
