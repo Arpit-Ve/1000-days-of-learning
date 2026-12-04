@@ -809,3 +809,8 @@ Curated developer productivity tips and reflections.
 > Structured logging is essential for debugging distributed systems effectively.
 
 ---
+
+### 2026-12-04
+> Using linters and formatters eliminates 90% of style-related code review comments.
+
+---
