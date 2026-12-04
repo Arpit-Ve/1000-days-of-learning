@@ -819,3 +819,8 @@ Curated developer productivity tips and reflections.
 > Documentation written during development is 3x more accurate than retrospective docs.
 
 ---
+
+### 2026-12-04
+> Keeping functions under 20 lines improves readability and testability.
+
+---
