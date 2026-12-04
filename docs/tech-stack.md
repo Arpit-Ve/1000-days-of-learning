@@ -3299,3 +3299,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Recommended for side projects
 
 ---
+
+## 2026-12-04 — CSS architecture
+
+**Evaluation:**
+
+✅ Pros:
+- Scalable
+- Easy to learn
+
+⚠️ Cons:
+- Heavy bundle size
+- Limited ecosystem
+
+**Verdict:** Use cautiously
+
+---
