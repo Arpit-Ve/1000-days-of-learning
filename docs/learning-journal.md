@@ -1862,3 +1862,12 @@ _Logged at 03:31 PM_
 - Noted areas that need deeper investigation
 
 ---
+
+## 2026-12-04 — edge computing
+_Logged at 05:52 PM_
+
+- Explored key concepts around edge computing
+- Identified practical applications for current projects
+- Noted areas that need deeper investigation
+
+---
