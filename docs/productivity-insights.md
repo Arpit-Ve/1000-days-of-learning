@@ -824,3 +824,8 @@ Curated developer productivity tips and reflections.
 > Keeping functions under 20 lines improves readability and testability.
 
 ---
+
+### 2026-12-04
+> Load testing before launch prevents embarrassing production outages.
+
+---
