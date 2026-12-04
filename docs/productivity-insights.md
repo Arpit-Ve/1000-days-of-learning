@@ -804,3 +804,8 @@ Curated developer productivity tips and reflections.
 > Pair programming accelerates onboarding and knowledge transfer significantly.
 
 ---
+
+### 2026-12-04
+> Structured logging is essential for debugging distributed systems effectively.
+
+---
