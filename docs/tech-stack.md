@@ -3346,3 +3346,18 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Worth adopting
 
 ---
+
+## 2026-12-06 — A/B testing infrastructure
+
+**Evaluation:**
+
+✅ Pros:
+- Well-documented
+- Active community
+
+⚠️ Cons:
+- Complex setup
+
+**Verdict:** Worth adopting
+
+---
