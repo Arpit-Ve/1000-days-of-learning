@@ -2732,3 +2732,17 @@ Brainstorming log for future development projects.
 **Priority:** High
 
 ---
+
+## 2026-12-06 — real-time collaboration tool
+
+**Concept:** Build a real-time collaboration tool with modern tooling.
+
+**Planned Features:**
+- [ ] Database integration
+- [ ] REST API backend
+- [ ] Performance monitoring
+- [ ] Search functionality
+
+**Priority:** High
+
+---
