@@ -3361,3 +3361,20 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Worth adopting
 
 ---
+
+## 2026-12-06 — caching strategies
+
+**Evaluation:**
+
+✅ Pros:
+- Good performance
+- Active community
+- Scalable
+
+⚠️ Cons:
+- Verbose syntax
+- Complex setup
+
+**Verdict:** Recommended for side projects
+
+---
