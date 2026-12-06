@@ -849,3 +849,8 @@ Curated developer productivity tips and reflections.
 > Error handling should be designed first, not bolted on as an afterthought.
 
 ---
+
+### 2026-12-07
+> Dependency updates should be done weekly to avoid large, risky version jumps.
+
+---
