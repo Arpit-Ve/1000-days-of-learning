@@ -3315,3 +3315,18 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Use cautiously
 
 ---
+
+## 2026-12-06 — WebSocket real-time communication
+
+**Evaluation:**
+
+✅ Pros:
+- Well-documented
+- Active community
+
+⚠️ Cons:
+- Heavy bundle size
+
+**Verdict:** Recommended for side projects
+
+---
