@@ -844,3 +844,8 @@ Curated developer productivity tips and reflections.
 > Optimistic UI updates improve perceived performance by 40% in user studies.
 
 ---
+
+### 2026-12-06
+> Error handling should be designed first, not bolted on as an afterthought.
+
+---
