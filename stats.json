@@ -1,12 +1,15 @@
 {
-  "generated": "2026-12-06T04:43:57.419Z",
-  "totalEntries": 949,
+  "generated": "2026-12-06T11:35:54.328Z",
+  "totalEntries": 959,
   "topicsExplored": [
     "system design patterns",
     "microservices architecture",
     "database optimization",
     "API design best practices",
-    "authentication & authorization"
+    "authentication & authorization",
+    "CI/CD pipelines",
+    "containerization with Docker",
+    "Kubernetes orchestration"
   ],
   "activeDays": 64,
   "lastUpdate": "2026-12-06",
