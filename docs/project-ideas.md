@@ -2777,3 +2777,18 @@ Brainstorming log for future development projects.
 **Priority:** High
 
 ---
+
+## 2026-12-07 — URL shortener service
+
+**Concept:** Build a URL shortener service with modern tooling.
+
+**Planned Features:**
+- [ ] Dark mode support
+- [ ] Export & import features
+- [ ] Notification system
+- [ ] Analytics dashboard
+- [ ] Responsive mobile-first design
+
+**Priority:** Low
+
+---
