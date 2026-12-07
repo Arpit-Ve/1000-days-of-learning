@@ -2746,3 +2746,19 @@ Brainstorming log for future development projects.
 **Priority:** High
 
 ---
+
+## 2026-12-07 — recipe organizer
+
+**Concept:** Build a recipe organizer with modern tooling.
+
+**Planned Features:**
+- [ ] Dark mode support
+- [ ] Real-time data synchronization
+- [ ] REST API backend
+- [ ] CI/CD pipeline setup
+- [ ] User authentication & profiles
+- [ ] Notification system
+
+**Priority:** High
+
+---
