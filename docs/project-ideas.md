@@ -2808,3 +2808,19 @@ Brainstorming log for future development projects.
 **Priority:** High
 
 ---
+
+## 2026-12-07 — browser extension for productivity
+
+**Concept:** Build a browser extension for productivity with modern tooling.
+
+**Planned Features:**
+- [ ] REST API backend
+- [ ] Performance monitoring
+- [ ] Dark mode support
+- [ ] Database integration
+- [ ] Responsive mobile-first design
+- [ ] User authentication & profiles
+
+**Priority:** Low
+
+---
