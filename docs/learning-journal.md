@@ -1880,3 +1880,13 @@ _Logged at 10:13 AM_
 - Noted areas that need deeper investigation
 
 ---
+
+## 2026-12-07 — feature flags & toggles
+_Logged at 02:22 PM_
+
+- Connected this topic to previous learnings
+- Explored key concepts around feature flags & toggles
+- Identified practical applications for current projects
+- Noted areas that need deeper investigation
+
+---
