@@ -3213,3 +3213,14 @@ Tracking learning progress and project milestones.
 | DevOps & Infrastructure | ████████░░░░░░░░░░░░ | 40% |
 
 ---
+
+## Weekly Check-in — 2026-12-07
+
+| Area | Progress | % |
+|------|----------|---|
+| DevOps & Infrastructure | ██████░░░░░░░░░░░░░░ | 28% |
+| System Design | ████████░░░░░░░░░░░░ | 41% |
+| Documentation | ██████████░░░░░░░░░░ | 52% |
+| Backend Engineering | ████████████████░░░░ | 81% |
+
+---
