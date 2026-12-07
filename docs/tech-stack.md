@@ -3440,3 +3440,20 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Recommended for side projects
 
 ---
+
+## 2026-12-07 — CI/CD pipelines
+
+**Evaluation:**
+
+✅ Pros:
+- Well-documented
+- Easy to learn
+- Active community
+
+⚠️ Cons:
+- Steep learning curve
+- Verbose syntax
+
+**Verdict:** Monitor progress
+
+---
