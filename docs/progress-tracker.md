@@ -3247,3 +3247,13 @@ Tracking learning progress and project milestones.
 | Documentation | ██████████████████░░ | 88% |
 
 ---
+
+## Weekly Check-in — 2026-12-08
+
+| Area | Progress | % |
+|------|----------|---|
+| Testing & QA | ██████████████░░░░░░ | 69% |
+| System Design | ██████░░░░░░░░░░░░░░ | 32% |
+| Frontend Development | ████████████████░░░░ | 82% |
+
+---
