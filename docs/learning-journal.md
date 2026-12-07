@@ -1925,3 +1925,12 @@ _Logged at 09:02 PM_
 - Noted areas that need deeper investigation
 
 ---
+
+## 2026-12-07 — React internals
+_Logged at 09:02 PM_
+
+- Noted areas that need deeper investigation
+- Connected this topic to previous learnings
+- Identified practical applications for current projects
+
+---
