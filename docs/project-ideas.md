@@ -2792,3 +2792,19 @@ Brainstorming log for future development projects.
 **Priority:** Low
 
 ---
+
+## 2026-12-07 — weather dashboard
+
+**Concept:** Build a weather dashboard with modern tooling.
+
+**Planned Features:**
+- [ ] Analytics dashboard
+- [ ] Export & import features
+- [ ] Search functionality
+- [ ] Dark mode support
+- [ ] Database integration
+- [ ] User authentication & profiles
+
+**Priority:** High
+
+---
