@@ -859,3 +859,8 @@ Curated developer productivity tips and reflections.
 > Using meaningful variable names eliminates the need for most inline comments.
 
 ---
+
+### 2026-12-08
+> Load testing before launch prevents embarrassing production outages.
+
+---
