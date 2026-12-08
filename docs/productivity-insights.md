@@ -854,3 +854,8 @@ Curated developer productivity tips and reflections.
 > Dependency updates should be done weekly to avoid large, risky version jumps.
 
 ---
+
+### 2026-12-08
+> Using meaningful variable names eliminates the need for most inline comments.
+
+---
