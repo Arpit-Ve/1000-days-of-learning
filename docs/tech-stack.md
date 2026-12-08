@@ -3457,3 +3457,20 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Monitor progress
 
 ---
+
+## 2026-12-08 — API design best practices
+
+**Evaluation:**
+
+✅ Pros:
+- Scalable
+- Easy to learn
+- Good performance
+
+⚠️ Cons:
+- Steep learning curve
+- Heavy bundle size
+
+**Verdict:** Use cautiously
+
+---
