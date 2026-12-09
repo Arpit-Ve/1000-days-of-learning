@@ -874,3 +874,8 @@ Curated developer productivity tips and reflections.
 > Keeping functions under 20 lines improves readability and testability.
 
 ---
+
+### 2026-12-09
+> Learning one new tool or language concept per week compounds dramatically over time.
+
+---
