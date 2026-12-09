@@ -869,3 +869,8 @@ Curated developer productivity tips and reflections.
 > Feature branches should be merged within 2 days to avoid merge conflicts.
 
 ---
+
+### 2026-12-09
+> Keeping functions under 20 lines improves readability and testability.
+
+---
