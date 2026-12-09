@@ -3505,3 +3505,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Worth adopting
 
 ---
+
+## 2026-12-09 — domain-driven design
+
+**Evaluation:**
+
+✅ Pros:
+- Good performance
+- Easy to learn
+
+⚠️ Cons:
+- Limited ecosystem
+- Complex setup
+
+**Verdict:** Monitor progress
+
+---
