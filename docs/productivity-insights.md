@@ -864,3 +864,8 @@ Curated developer productivity tips and reflections.
 > Load testing before launch prevents embarrassing production outages.
 
 ---
+
+### 2026-12-09
+> Feature branches should be merged within 2 days to avoid merge conflicts.
+
+---
