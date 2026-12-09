@@ -3521,3 +3521,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Monitor progress
 
 ---
+
+## 2026-12-09 — CSS architecture
+
+**Evaluation:**
+
+✅ Pros:
+- Scalable
+- Well-documented
+
+⚠️ Cons:
+- Complex setup
+- Verbose syntax
+
+**Verdict:** Monitor progress
+
+---
