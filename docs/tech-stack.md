@@ -3474,3 +3474,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Use cautiously
 
 ---
+
+## 2026-12-09 — Kubernetes orchestration
+
+**Evaluation:**
+
+✅ Pros:
+- Easy to learn
+- Active community
+- Scalable
+
+⚠️ Cons:
+- Verbose syntax
+
+**Verdict:** Recommended for side projects
+
+---
