@@ -3269,3 +3269,13 @@ Tracking learning progress and project milestones.
 | Testing & QA | █████░░░░░░░░░░░░░░░ | 25% |
 
 ---
+
+## Weekly Check-in — 2026-12-09
+
+| Area | Progress | % |
+|------|----------|---|
+| Testing & QA | ██████████░░░░░░░░░░ | 50% |
+| DevOps & Infrastructure | ███████████████░░░░░ | 74% |
+| Documentation | █████████████████░░░ | 86% |
+
+---
