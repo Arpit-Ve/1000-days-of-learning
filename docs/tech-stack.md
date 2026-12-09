@@ -3490,3 +3490,18 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Recommended for side projects
 
 ---
+
+## 2026-12-09 — serverless computing
+
+**Evaluation:**
+
+✅ Pros:
+- Active community
+- Well-documented
+
+⚠️ Cons:
+- Heavy bundle size
+
+**Verdict:** Worth adopting
+
+---
