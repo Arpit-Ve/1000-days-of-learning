@@ -894,3 +894,8 @@ Curated developer productivity tips and reflections.
 > Pair programming accelerates onboarding and knowledge transfer significantly.
 
 ---
+
+### 2026-12-09
+> Breaking PRs into smaller chunks leads to faster, more thorough reviews.
+
+---
