@@ -1995,3 +1995,13 @@ _Logged at 10:48 AM_
 - Noted areas that need deeper investigation
 
 ---
+
+## 2026-12-10 — monitoring & observability
+_Logged at 10:53 AM_
+
+- Identified practical applications for current projects
+- Explored key concepts around monitoring & observability
+- Noted areas that need deeper investigation
+- Connected this topic to previous learnings
+
+---
