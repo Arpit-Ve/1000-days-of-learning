@@ -1968,3 +1968,11 @@ _Logged at 10:48 AM_
 - Identified practical applications for current projects
 
 ---
+
+## 2026-12-10 — authentication & authorization
+_Logged at 10:48 AM_
+
+- Explored key concepts around authentication & authorization
+- Connected this topic to previous learnings
+
+---
