@@ -3537,3 +3537,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Monitor progress
 
 ---
+
+## 2026-12-10 — data serialization formats
+
+**Evaluation:**
+
+✅ Pros:
+- Easy to learn
+- Well-documented
+
+⚠️ Cons:
+- Heavy bundle size
+- Limited ecosystem
+
+**Verdict:** Monitor progress
+
+---
