@@ -904,3 +904,8 @@ Curated developer productivity tips and reflections.
 > Dependency updates should be done weekly to avoid large, risky version jumps.
 
 ---
+
+### 2026-12-10
+> Context switching costs approximately 23 minutes of recovery time per interruption.
+
+---
