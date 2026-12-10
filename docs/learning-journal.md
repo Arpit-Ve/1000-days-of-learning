@@ -1976,3 +1976,12 @@ _Logged at 10:48 AM_
 - Connected this topic to previous learnings
 
 ---
+
+## 2026-12-10 — code review guidelines
+_Logged at 10:48 AM_
+
+- Explored key concepts around code review guidelines
+- Identified practical applications for current projects
+- Noted areas that need deeper investigation
+
+---
