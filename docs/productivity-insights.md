@@ -929,3 +929,8 @@ Curated developer productivity tips and reflections.
 > Regular refactoring prevents technical debt accumulation — allocate 20% time weekly.
 
 ---
+
+### 2026-12-11
+> Error handling should be designed first, not bolted on as an afterthought.
+
+---
