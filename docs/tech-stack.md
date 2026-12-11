@@ -3648,3 +3648,20 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Use cautiously
 
 ---
+
+## 2026-12-11 — OAuth 2.0 flows
+
+**Evaluation:**
+
+✅ Pros:
+- Scalable
+- Well-documented
+- Easy to learn
+
+⚠️ Cons:
+- Complex setup
+- Verbose syntax
+
+**Verdict:** Recommended for side projects
+
+---
