@@ -3568,3 +3568,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Recommended for side projects
 
 ---
+
+## 2026-12-11 — WebSocket real-time communication
+
+**Evaluation:**
+
+✅ Pros:
+- Scalable
+- Easy to learn
+- Active community
+
+⚠️ Cons:
+- Steep learning curve
+
+**Verdict:** Worth adopting
+
+---
