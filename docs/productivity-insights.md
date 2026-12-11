@@ -919,3 +919,8 @@ Curated developer productivity tips and reflections.
 > API versioning from day one saves months of backward-compatibility headaches.
 
 ---
+
+### 2026-12-11
+> Context switching costs approximately 23 minutes of recovery time per interruption.
+
+---
