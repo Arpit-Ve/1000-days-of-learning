@@ -3695,3 +3695,20 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Use cautiously
 
 ---
+
+## 2026-12-11 — caching strategies
+
+**Evaluation:**
+
+✅ Pros:
+- Scalable
+- Good performance
+- Active community
+
+⚠️ Cons:
+- Steep learning curve
+- Limited ecosystem
+
+**Verdict:** Use cautiously
+
+---
