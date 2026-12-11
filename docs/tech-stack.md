@@ -3680,3 +3680,18 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Use cautiously
 
 ---
+
+## 2026-12-11 — React internals
+
+**Evaluation:**
+
+✅ Pros:
+- Easy to learn
+- Good performance
+
+⚠️ Cons:
+- Limited ecosystem
+
+**Verdict:** Use cautiously
+
+---
