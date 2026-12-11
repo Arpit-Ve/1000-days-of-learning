@@ -3712,3 +3712,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Use cautiously
 
 ---
+
+## 2026-12-11 — CSS architecture
+
+**Evaluation:**
+
+✅ Pros:
+- Well-documented
+- Good performance
+- Easy to learn
+
+⚠️ Cons:
+- Verbose syntax
+
+**Verdict:** Recommended for side projects
+
+---
