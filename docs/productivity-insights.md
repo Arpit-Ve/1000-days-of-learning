@@ -934,3 +934,8 @@ Curated developer productivity tips and reflections.
 > Error handling should be designed first, not bolted on as an afterthought.
 
 ---
+
+### 2026-12-11
+> Error handling should be designed first, not bolted on as an afterthought.
+
+---
