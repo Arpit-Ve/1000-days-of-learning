@@ -3744,3 +3744,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Use cautiously
 
 ---
+
+## 2026-12-11 — message queues & event-driven design
+
+**Evaluation:**
+
+✅ Pros:
+- Active community
+- Easy to learn
+
+⚠️ Cons:
+- Complex setup
+- Verbose syntax
+
+**Verdict:** Worth adopting
+
+---
