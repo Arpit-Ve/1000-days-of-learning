@@ -3584,3 +3584,18 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Worth adopting
 
 ---
+
+## 2026-12-11 — message queues & event-driven design
+
+**Evaluation:**
+
+✅ Pros:
+- Good performance
+- Active community
+
+⚠️ Cons:
+- Heavy bundle size
+
+**Verdict:** Use cautiously
+
+---
