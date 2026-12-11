@@ -3326,3 +3326,13 @@ Tracking learning progress and project milestones.
 | Testing & QA | ███████░░░░░░░░░░░░░ | 35% |
 
 ---
+
+## Weekly Check-in — 2026-12-11
+
+| Area | Progress | % |
+|------|----------|---|
+| Documentation | ███████████████████░ | 95% |
+| System Design | ████████░░░░░░░░░░░░ | 39% |
+| Testing & QA | ██████████░░░░░░░░░░ | 48% |
+
+---
