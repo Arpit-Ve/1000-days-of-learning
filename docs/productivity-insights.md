@@ -909,3 +909,8 @@ Curated developer productivity tips and reflections.
 > Context switching costs approximately 23 minutes of recovery time per interruption.
 
 ---
+
+### 2026-12-11
+> Using meaningful variable names eliminates the need for most inline comments.
+
+---
