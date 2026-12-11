@@ -3614,3 +3614,20 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Use cautiously
 
 ---
+
+## 2026-12-11 — GraphQL vs REST
+
+**Evaluation:**
+
+✅ Pros:
+- Good performance
+- Scalable
+- Active community
+
+⚠️ Cons:
+- Steep learning curve
+- Limited ecosystem
+
+**Verdict:** Monitor progress
+
+---
