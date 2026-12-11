@@ -3631,3 +3631,20 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Monitor progress
 
 ---
+
+## 2026-12-11 — domain-driven design
+
+**Evaluation:**
+
+✅ Pros:
+- Well-documented
+- Active community
+- Good performance
+
+⚠️ Cons:
+- Steep learning curve
+- Verbose syntax
+
+**Verdict:** Use cautiously
+
+---
