@@ -914,3 +914,8 @@ Curated developer productivity tips and reflections.
 > Using meaningful variable names eliminates the need for most inline comments.
 
 ---
+
+### 2026-12-11
+> API versioning from day one saves months of backward-compatibility headaches.
+
+---
