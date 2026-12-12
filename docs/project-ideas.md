@@ -2972,3 +2972,18 @@ Brainstorming log for future development projects.
 **Priority:** Low
 
 ---
+
+## 2026-12-12 — habit tracking app
+
+**Concept:** Build a habit tracking app with modern tooling.
+
+**Planned Features:**
+- [ ] Search functionality
+- [ ] Performance monitoring
+- [ ] User authentication & profiles
+- [ ] Database integration
+- [ ] Notification system
+
+**Priority:** Low
+
+---
