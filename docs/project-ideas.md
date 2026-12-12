@@ -2943,3 +2943,17 @@ Brainstorming log for future development projects.
 **Priority:** Medium
 
 ---
+
+## 2026-12-12 — kanban board
+
+**Concept:** Build a kanban board with modern tooling.
+
+**Planned Features:**
+- [ ] Notification system
+- [ ] Dark mode support
+- [ ] Search functionality
+- [ ] Analytics dashboard
+
+**Priority:** Low
+
+---
