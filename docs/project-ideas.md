@@ -2902,3 +2902,18 @@ Brainstorming log for future development projects.
 **Priority:** High
 
 ---
+
+## 2026-12-12 — habit tracking app
+
+**Concept:** Build a habit tracking app with modern tooling.
+
+**Planned Features:**
+- [ ] CI/CD pipeline setup
+- [ ] REST API backend
+- [ ] Search functionality
+- [ ] Real-time data synchronization
+- [ ] Responsive mobile-first design
+
+**Priority:** Medium
+
+---
