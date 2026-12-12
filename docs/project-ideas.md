@@ -2917,3 +2917,16 @@ Brainstorming log for future development projects.
 **Priority:** Medium
 
 ---
+
+## 2026-12-12 — time tracking tool
+
+**Concept:** Build a time tracking tool with modern tooling.
+
+**Planned Features:**
+- [ ] Database integration
+- [ ] Performance monitoring
+- [ ] Dark mode support
+
+**Priority:** Low
+
+---
