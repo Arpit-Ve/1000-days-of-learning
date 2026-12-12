@@ -3775,3 +3775,20 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Use cautiously
 
 ---
+
+## 2026-12-12 — A/B testing infrastructure
+
+**Evaluation:**
+
+✅ Pros:
+- Active community
+- Well-documented
+- Good performance
+
+⚠️ Cons:
+- Complex setup
+- Verbose syntax
+
+**Verdict:** Recommended for side projects
+
+---
