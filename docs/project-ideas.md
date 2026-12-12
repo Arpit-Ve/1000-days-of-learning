@@ -3002,3 +3002,19 @@ Brainstorming log for future development projects.
 **Priority:** High
 
 ---
+
+## 2026-12-13 — markdown editor with live preview
+
+**Concept:** Build a markdown editor with live preview with modern tooling.
+
+**Planned Features:**
+- [ ] User authentication & profiles
+- [ ] Export & import features
+- [ ] CI/CD pipeline setup
+- [ ] REST API backend
+- [ ] Responsive mobile-first design
+- [ ] Analytics dashboard
+
+**Priority:** Medium
+
+---
