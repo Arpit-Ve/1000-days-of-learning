@@ -2930,3 +2930,16 @@ Brainstorming log for future development projects.
 **Priority:** Low
 
 ---
+
+## 2026-12-12 — personal finance tracker
+
+**Concept:** Build a personal finance tracker with modern tooling.
+
+**Planned Features:**
+- [ ] Analytics dashboard
+- [ ] User authentication & profiles
+- [ ] Responsive mobile-first design
+
+**Priority:** Medium
+
+---
