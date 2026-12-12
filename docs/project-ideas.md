@@ -2987,3 +2987,18 @@ Brainstorming log for future development projects.
 **Priority:** Low
 
 ---
+
+## 2026-12-12 — JSON formatter tool
+
+**Concept:** Build a JSON formatter tool with modern tooling.
+
+**Planned Features:**
+- [ ] Search functionality
+- [ ] User authentication & profiles
+- [ ] Export & import features
+- [ ] Responsive mobile-first design
+- [ ] REST API backend
+
+**Priority:** High
+
+---
