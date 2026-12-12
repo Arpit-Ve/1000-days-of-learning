@@ -2957,3 +2957,18 @@ Brainstorming log for future development projects.
 **Priority:** Low
 
 ---
+
+## 2026-12-12 — weather dashboard
+
+**Concept:** Build a weather dashboard with modern tooling.
+
+**Planned Features:**
+- [ ] Export & import features
+- [ ] Performance monitoring
+- [ ] REST API backend
+- [ ] Analytics dashboard
+- [ ] Search functionality
+
+**Priority:** Low
+
+---
