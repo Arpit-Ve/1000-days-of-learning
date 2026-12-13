@@ -3856,3 +3856,18 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Monitor progress
 
 ---
+
+## 2026-12-14 — Node.js event loop
+
+**Evaluation:**
+
+✅ Pros:
+- Easy to learn
+- Well-documented
+
+⚠️ Cons:
+- Complex setup
+
+**Verdict:** Recommended for side projects
+
+---
