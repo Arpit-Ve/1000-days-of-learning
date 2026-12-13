@@ -3840,3 +3840,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Recommended for side projects
 
 ---
+
+## 2026-12-13 — event sourcing
+
+**Evaluation:**
+
+✅ Pros:
+- Active community
+- Good performance
+
+⚠️ Cons:
+- Limited ecosystem
+- Steep learning curve
+
+**Verdict:** Monitor progress
+
+---
