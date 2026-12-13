@@ -2155,3 +2155,12 @@ _Logged at 10:08 PM_
 - Noted areas that need deeper investigation
 
 ---
+
+## 2026-12-13 — WebSocket real-time communication
+_Logged at 10:08 PM_
+
+- Connected this topic to previous learnings
+- Explored key concepts around WebSocket real-time communication
+- Noted areas that need deeper investigation
+
+---
