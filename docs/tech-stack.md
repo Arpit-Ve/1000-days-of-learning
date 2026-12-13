@@ -3823,3 +3823,20 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Monitor progress
 
 ---
+
+## 2026-12-13 — CQRS pattern
+
+**Evaluation:**
+
+✅ Pros:
+- Scalable
+- Good performance
+- Easy to learn
+
+⚠️ Cons:
+- Verbose syntax
+- Steep learning curve
+
+**Verdict:** Recommended for side projects
+
+---
