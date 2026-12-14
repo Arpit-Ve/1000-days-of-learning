@@ -3018,3 +3018,16 @@ Brainstorming log for future development projects.
 **Priority:** Medium
 
 ---
+
+## 2026-12-14 — habit tracking app
+
+**Concept:** Build a habit tracking app with modern tooling.
+
+**Planned Features:**
+- [ ] User authentication & profiles
+- [ ] Dark mode support
+- [ ] Responsive mobile-first design
+
+**Priority:** Low
+
+---
