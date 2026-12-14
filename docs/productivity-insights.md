@@ -964,3 +964,8 @@ Curated developer productivity tips and reflections.
 > Regular refactoring prevents technical debt accumulation — allocate 20% time weekly.
 
 ---
+
+### 2026-12-14
+> Standing meetings should never exceed 15 minutes for optimal attention retention.
+
+---
