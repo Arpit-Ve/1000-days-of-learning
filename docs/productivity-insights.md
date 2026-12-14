@@ -954,3 +954,8 @@ Curated developer productivity tips and reflections.
 > Optimistic UI updates improve perceived performance by 40% in user studies.
 
 ---
+
+### 2026-12-14
+> Continuous integration catches 85% of integration bugs before they reach staging.
+
+---
