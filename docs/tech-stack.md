@@ -3871,3 +3871,20 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Recommended for side projects
 
 ---
+
+## 2026-12-14 — message queues & event-driven design
+
+**Evaluation:**
+
+✅ Pros:
+- Active community
+- Easy to learn
+- Good performance
+
+⚠️ Cons:
+- Steep learning curve
+- Limited ecosystem
+
+**Verdict:** Worth adopting
+
+---
