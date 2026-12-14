@@ -3968,3 +3968,20 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Use cautiously
 
 ---
+
+## 2026-12-14 — feature flags & toggles
+
+**Evaluation:**
+
+✅ Pros:
+- Easy to learn
+- Good performance
+- Active community
+
+⚠️ Cons:
+- Limited ecosystem
+- Complex setup
+
+**Verdict:** Use cautiously
+
+---
