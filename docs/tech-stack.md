@@ -3903,3 +3903,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Use cautiously
 
 ---
+
+## 2026-12-14 — rate limiting & throttling
+
+**Evaluation:**
+
+✅ Pros:
+- Well-documented
+- Easy to learn
+- Active community
+
+⚠️ Cons:
+- Steep learning curve
+
+**Verdict:** Recommended for side projects
+
+---
