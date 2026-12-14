@@ -984,3 +984,8 @@ Curated developer productivity tips and reflections.
 > API versioning from day one saves months of backward-compatibility headaches.
 
 ---
+
+### 2026-12-14
+> Feature branches should be merged within 2 days to avoid merge conflicts.
+
+---
