@@ -974,3 +974,8 @@ Curated developer productivity tips and reflections.
 > Learning one new tool or language concept per week compounds dramatically over time.
 
 ---
+
+### 2026-12-14
+> Code reviews done within 24 hours have 40% fewer follow-up iterations.
+
+---
