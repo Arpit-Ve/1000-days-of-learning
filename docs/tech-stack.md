@@ -3919,3 +3919,20 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Recommended for side projects
 
 ---
+
+## 2026-12-14 — monitoring & observability
+
+**Evaluation:**
+
+✅ Pros:
+- Easy to learn
+- Scalable
+- Active community
+
+⚠️ Cons:
+- Heavy bundle size
+- Verbose syntax
+
+**Verdict:** Worth adopting
+
+---
