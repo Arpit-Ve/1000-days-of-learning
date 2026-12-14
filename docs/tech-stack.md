@@ -3985,3 +3985,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Use cautiously
 
 ---
+
+## 2026-12-14 — code review guidelines
+
+**Evaluation:**
+
+✅ Pros:
+- Scalable
+- Easy to learn
+- Well-documented
+
+⚠️ Cons:
+- Steep learning curve
+
+**Verdict:** Use cautiously
+
+---
