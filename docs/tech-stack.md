@@ -3888,3 +3888,18 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Worth adopting
 
 ---
+
+## 2026-12-14 — event sourcing
+
+**Evaluation:**
+
+✅ Pros:
+- Active community
+- Easy to learn
+
+⚠️ Cons:
+- Heavy bundle size
+
+**Verdict:** Use cautiously
+
+---
