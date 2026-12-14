@@ -3031,3 +3031,16 @@ Brainstorming log for future development projects.
 **Priority:** Low
 
 ---
+
+## 2026-12-14 — quiz generator
+
+**Concept:** Build a quiz generator with modern tooling.
+
+**Planned Features:**
+- [ ] CI/CD pipeline setup
+- [ ] Database integration
+- [ ] Real-time data synchronization
+
+**Priority:** High
+
+---
