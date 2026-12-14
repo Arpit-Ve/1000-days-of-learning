@@ -3936,3 +3936,18 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Worth adopting
 
 ---
+
+## 2026-12-14 — feature flags & toggles
+
+**Evaluation:**
+
+✅ Pros:
+- Good performance
+- Easy to learn
+
+⚠️ Cons:
+- Steep learning curve
+
+**Verdict:** Worth adopting
+
+---
