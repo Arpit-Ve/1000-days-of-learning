@@ -3951,3 +3951,20 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Worth adopting
 
 ---
+
+## 2026-12-14 — A/B testing infrastructure
+
+**Evaluation:**
+
+✅ Pros:
+- Good performance
+- Well-documented
+- Scalable
+
+⚠️ Cons:
+- Heavy bundle size
+- Verbose syntax
+
+**Verdict:** Use cautiously
+
+---
