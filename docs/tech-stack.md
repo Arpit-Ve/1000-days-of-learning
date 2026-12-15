@@ -4001,3 +4001,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Use cautiously
 
 ---
+
+## 2026-12-15 — message queues & event-driven design
+
+**Evaluation:**
+
+✅ Pros:
+- Easy to learn
+- Well-documented
+
+⚠️ Cons:
+- Limited ecosystem
+- Complex setup
+
+**Verdict:** Worth adopting
+
+---
