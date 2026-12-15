@@ -2209,3 +2209,12 @@ _Logged at 01:16 PM_
 - Explored key concepts around GraphQL vs REST
 
 ---
+
+## 2026-12-15 — GraphQL vs REST
+_Logged at 04:38 PM_
+
+- Explored key concepts around GraphQL vs REST
+- Identified practical applications for current projects
+- Noted areas that need deeper investigation
+
+---
