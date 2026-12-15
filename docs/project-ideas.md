@@ -3075,3 +3075,18 @@ Brainstorming log for future development projects.
 **Priority:** Medium
 
 ---
+
+## 2026-12-15 — color palette generator
+
+**Concept:** Build a color palette generator with modern tooling.
+
+**Planned Features:**
+- [ ] REST API backend
+- [ ] Notification system
+- [ ] User authentication & profiles
+- [ ] Search functionality
+- [ ] Responsive mobile-first design
+
+**Priority:** High
+
+---
