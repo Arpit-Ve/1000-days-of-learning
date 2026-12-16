@@ -4078,3 +4078,18 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Use cautiously
 
 ---
+
+## 2026-12-16 — database optimization
+
+**Evaluation:**
+
+✅ Pros:
+- Scalable
+- Easy to learn
+
+⚠️ Cons:
+- Complex setup
+
+**Verdict:** Recommended for side projects
+
+---
