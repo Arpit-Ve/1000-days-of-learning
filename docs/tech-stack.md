@@ -4032,3 +4032,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Monitor progress
 
 ---
+
+## 2026-12-16 — monitoring & observability
+
+**Evaluation:**
+
+✅ Pros:
+- Scalable
+- Good performance
+
+⚠️ Cons:
+- Complex setup
+- Steep learning curve
+
+**Verdict:** Recommended for side projects
+
+---
