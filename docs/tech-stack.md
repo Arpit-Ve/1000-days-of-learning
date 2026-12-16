@@ -4063,3 +4063,18 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Monitor progress
 
 ---
+
+## 2026-12-16 — OAuth 2.0 flows
+
+**Evaluation:**
+
+✅ Pros:
+- Well-documented
+- Good performance
+
+⚠️ Cons:
+- Verbose syntax
+
+**Verdict:** Use cautiously
+
+---
