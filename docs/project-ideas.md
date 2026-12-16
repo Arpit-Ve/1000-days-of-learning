@@ -3090,3 +3090,19 @@ Brainstorming log for future development projects.
 **Priority:** High
 
 ---
+
+## 2026-12-16 — code snippet manager
+
+**Concept:** Build a code snippet manager with modern tooling.
+
+**Planned Features:**
+- [ ] Responsive mobile-first design
+- [ ] Real-time data synchronization
+- [ ] Search functionality
+- [ ] CI/CD pipeline setup
+- [ ] User authentication & profiles
+- [ ] Export & import features
+
+**Priority:** Low
+
+---
