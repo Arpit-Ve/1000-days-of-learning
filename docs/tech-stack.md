@@ -4156,3 +4156,20 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Worth adopting
 
 ---
+
+## 2026-12-18 — functional programming
+
+**Evaluation:**
+
+✅ Pros:
+- Scalable
+- Well-documented
+- Easy to learn
+
+⚠️ Cons:
+- Steep learning curve
+- Verbose syntax
+
+**Verdict:** Worth adopting
+
+---
