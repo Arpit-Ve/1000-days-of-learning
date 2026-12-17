@@ -4140,3 +4140,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Recommended for side projects
 
 ---
+
+## 2026-12-17 — authentication & authorization
+
+**Evaluation:**
+
+✅ Pros:
+- Well-documented
+- Active community
+- Easy to learn
+
+⚠️ Cons:
+- Limited ecosystem
+
+**Verdict:** Worth adopting
+
+---
