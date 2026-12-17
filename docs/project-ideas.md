@@ -3106,3 +3106,18 @@ Brainstorming log for future development projects.
 **Priority:** Low
 
 ---
+
+## 2026-12-17 — time tracking tool
+
+**Concept:** Build a time tracking tool with modern tooling.
+
+**Planned Features:**
+- [ ] Export & import features
+- [ ] Search functionality
+- [ ] Analytics dashboard
+- [ ] Real-time data synchronization
+- [ ] User authentication & profiles
+
+**Priority:** Medium
+
+---
