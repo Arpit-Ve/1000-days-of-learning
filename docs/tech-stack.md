@@ -4093,3 +4093,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Recommended for side projects
 
 ---
+
+## 2026-12-17 — caching strategies
+
+**Evaluation:**
+
+✅ Pros:
+- Well-documented
+- Easy to learn
+- Active community
+
+⚠️ Cons:
+- Steep learning curve
+
+**Verdict:** Use cautiously
+
+---
