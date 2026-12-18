@@ -1024,3 +1024,8 @@ Curated developer productivity tips and reflections.
 > Error handling should be designed first, not bolted on as an afterthought.
 
 ---
+
+### 2026-12-18
+> Feature branches should be merged within 2 days to avoid merge conflicts.
+
+---
