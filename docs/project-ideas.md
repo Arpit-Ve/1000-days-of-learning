@@ -3180,3 +3180,17 @@ Brainstorming log for future development projects.
 **Priority:** Low
 
 ---
+
+## 2026-12-18 — color palette generator
+
+**Concept:** Build a color palette generator with modern tooling.
+
+**Planned Features:**
+- [ ] Dark mode support
+- [ ] CI/CD pipeline setup
+- [ ] REST API backend
+- [ ] Database integration
+
+**Priority:** Medium
+
+---
