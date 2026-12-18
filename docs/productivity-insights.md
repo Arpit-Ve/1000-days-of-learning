@@ -1014,3 +1014,8 @@ Curated developer productivity tips and reflections.
 > Writing unit tests before implementation reduces bug density by up to 60%.
 
 ---
+
+### 2026-12-18
+> Standing meetings should never exceed 15 minutes for optimal attention retention.
+
+---
