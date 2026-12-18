@@ -3121,3 +3121,19 @@ Brainstorming log for future development projects.
 **Priority:** Medium
 
 ---
+
+## 2026-12-18 — code snippet manager
+
+**Concept:** Build a code snippet manager with modern tooling.
+
+**Planned Features:**
+- [ ] User authentication & profiles
+- [ ] Analytics dashboard
+- [ ] Database integration
+- [ ] Search functionality
+- [ ] Real-time data synchronization
+- [ ] Performance monitoring
+
+**Priority:** Low
+
+---
