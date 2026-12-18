@@ -1009,3 +1009,8 @@ Curated developer productivity tips and reflections.
 > Optimistic UI updates improve perceived performance by 40% in user studies.
 
 ---
+
+### 2026-12-18
+> Writing unit tests before implementation reduces bug density by up to 60%.
+
+---
