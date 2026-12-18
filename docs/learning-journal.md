@@ -2317,3 +2317,13 @@ _Logged at 08:55 PM_
 - Identified practical applications for current projects
 
 ---
+
+## 2026-12-18 — feature flags & toggles
+_Logged at 09:37 AM_
+
+- Connected this topic to previous learnings
+- Explored key concepts around feature flags & toggles
+- Identified practical applications for current projects
+- Noted areas that need deeper investigation
+
+---
