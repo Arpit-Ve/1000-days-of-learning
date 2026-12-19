@@ -2327,3 +2327,11 @@ _Logged at 09:37 AM_
 - Noted areas that need deeper investigation
 
 ---
+
+## 2026-12-19 — code review guidelines
+_Logged at 12:57 PM_
+
+- Explored key concepts around code review guidelines
+- Connected this topic to previous learnings
+
+---
