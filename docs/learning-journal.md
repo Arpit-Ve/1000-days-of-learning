@@ -2354,3 +2354,11 @@ _Logged at 06:26 PM_
 - Explored key concepts around event sourcing
 
 ---
+
+## 2026-12-20 — Node.js event loop
+_Logged at 06:56 PM_
+
+- Explored key concepts around Node.js event loop
+- Connected this topic to previous learnings
+
+---
