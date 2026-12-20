@@ -1034,3 +1034,8 @@ Curated developer productivity tips and reflections.
 > The Pomodoro technique (25/5 min cycles) reduces decision fatigue over long days.
 
 ---
+
+### 2026-12-20
+> Standing meetings should never exceed 15 minutes for optimal attention retention.
+
+---
