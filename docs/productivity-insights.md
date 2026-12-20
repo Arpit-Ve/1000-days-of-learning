@@ -1044,3 +1044,8 @@ Curated developer productivity tips and reflections.
 > Standing meetings should never exceed 15 minutes for optimal attention retention.
 
 ---
+
+### 2026-12-20
+> Error handling should be designed first, not bolted on as an afterthought.
+
+---
