@@ -2345,3 +2345,12 @@ _Logged at 12:52 PM_
 - Connected this topic to previous learnings
 
 ---
+
+## 2026-12-20 — event sourcing
+_Logged at 06:26 PM_
+
+- Connected this topic to previous learnings
+- Identified practical applications for current projects
+- Explored key concepts around event sourcing
+
+---
