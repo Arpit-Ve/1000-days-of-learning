@@ -2335,3 +2335,13 @@ _Logged at 12:57 PM_
 - Connected this topic to previous learnings
 
 ---
+
+## 2026-12-20 — GraphQL vs REST
+_Logged at 12:52 PM_
+
+- Noted areas that need deeper investigation
+- Identified practical applications for current projects
+- Explored key concepts around GraphQL vs REST
+- Connected this topic to previous learnings
+
+---
