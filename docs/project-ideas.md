@@ -3224,3 +3224,18 @@ Brainstorming log for future development projects.
 **Priority:** Low
 
 ---
+
+## 2026-12-21 — fitness progress tracker
+
+**Concept:** Build a fitness progress tracker with modern tooling.
+
+**Planned Features:**
+- [ ] Analytics dashboard
+- [ ] Real-time data synchronization
+- [ ] Search functionality
+- [ ] Dark mode support
+- [ ] Database integration
+
+**Priority:** Low
+
+---
