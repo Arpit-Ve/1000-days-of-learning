@@ -2399,3 +2399,13 @@ _Logged at 10:53 AM_
 - Explored key concepts around A/B testing infrastructure
 
 ---
+
+## 2026-12-21 — serverless computing
+_Logged at 11:10 AM_
+
+- Connected this topic to previous learnings
+- Noted areas that need deeper investigation
+- Identified practical applications for current projects
+- Explored key concepts around serverless computing
+
+---
