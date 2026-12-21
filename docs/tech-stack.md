@@ -4205,3 +4205,18 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Use cautiously
 
 ---
+
+## 2026-12-21 — event sourcing
+
+**Evaluation:**
+
+✅ Pros:
+- Active community
+- Easy to learn
+
+⚠️ Cons:
+- Complex setup
+
+**Verdict:** Recommended for side projects
+
+---
