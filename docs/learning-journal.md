@@ -2389,3 +2389,13 @@ _Logged at 10:53 AM_
 - Noted areas that need deeper investigation
 
 ---
+
+## 2026-12-21 — A/B testing infrastructure
+_Logged at 10:53 AM_
+
+- Connected this topic to previous learnings
+- Noted areas that need deeper investigation
+- Identified practical applications for current projects
+- Explored key concepts around A/B testing infrastructure
+
+---
