@@ -2409,3 +2409,13 @@ _Logged at 11:10 AM_
 - Explored key concepts around serverless computing
 
 ---
+
+## 2026-12-22 — caching strategies
+_Logged at 10:14 AM_
+
+- Noted areas that need deeper investigation
+- Identified practical applications for current projects
+- Connected this topic to previous learnings
+- Explored key concepts around caching strategies
+
+---
