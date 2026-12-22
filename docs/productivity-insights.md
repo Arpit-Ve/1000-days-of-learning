@@ -1059,3 +1059,8 @@ Curated developer productivity tips and reflections.
 > Standing meetings should never exceed 15 minutes for optimal attention retention.
 
 ---
+
+### 2026-12-22
+> Pair programming accelerates onboarding and knowledge transfer significantly.
+
+---
