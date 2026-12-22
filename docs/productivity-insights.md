@@ -1084,3 +1084,8 @@ Curated developer productivity tips and reflections.
 > Dependency updates should be done weekly to avoid large, risky version jumps.
 
 ---
+
+### 2026-12-22
+> Using linters and formatters eliminates 90% of style-related code review comments.
+
+---
