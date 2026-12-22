@@ -4220,3 +4220,20 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Recommended for side projects
 
 ---
+
+## 2026-12-22 — A/B testing infrastructure
+
+**Evaluation:**
+
+✅ Pros:
+- Good performance
+- Easy to learn
+- Active community
+
+⚠️ Cons:
+- Complex setup
+- Limited ecosystem
+
+**Verdict:** Worth adopting
+
+---
