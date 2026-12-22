@@ -1074,3 +1074,8 @@ Curated developer productivity tips and reflections.
 > Deep work sessions of 90 minutes maximize cognitive output — schedule focused blocks.
 
 ---
+
+### 2026-12-22
+> Writing unit tests before implementation reduces bug density by up to 60%.
+
+---
