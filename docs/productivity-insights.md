@@ -1064,3 +1064,8 @@ Curated developer productivity tips and reflections.
 > Pair programming accelerates onboarding and knowledge transfer significantly.
 
 ---
+
+### 2026-12-22
+> Monitoring dashboards should display actionable metrics, not vanity numbers.
+
+---
