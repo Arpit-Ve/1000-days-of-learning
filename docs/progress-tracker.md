@@ -3537,3 +3537,15 @@ Tracking learning progress and project milestones.
 | System Design | ███████░░░░░░░░░░░░░ | 33% |
 
 ---
+
+## Weekly Check-in — 2026-12-22
+
+| Area | Progress | % |
+|------|----------|---|
+| System Design | █████████░░░░░░░░░░░ | 45% |
+| DevOps & Infrastructure | ████████░░░░░░░░░░░░ | 39% |
+| Backend Engineering | █████████████░░░░░░░ | 65% |
+| Frontend Development | ████████████████░░░░ | 79% |
+| Testing & QA | ███████░░░░░░░░░░░░░ | 37% |
+
+---
