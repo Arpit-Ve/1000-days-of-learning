@@ -3239,3 +3239,17 @@ Brainstorming log for future development projects.
 **Priority:** Low
 
 ---
+
+## 2026-12-22 — weather dashboard
+
+**Concept:** Build a weather dashboard with modern tooling.
+
+**Planned Features:**
+- [ ] REST API backend
+- [ ] User authentication & profiles
+- [ ] Real-time data synchronization
+- [ ] Responsive mobile-first design
+
+**Priority:** High
+
+---
