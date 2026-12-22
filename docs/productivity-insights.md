@@ -1069,3 +1069,8 @@ Curated developer productivity tips and reflections.
 > Monitoring dashboards should display actionable metrics, not vanity numbers.
 
 ---
+
+### 2026-12-22
+> Deep work sessions of 90 minutes maximize cognitive output — schedule focused blocks.
+
+---
