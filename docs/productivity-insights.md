@@ -1079,3 +1079,8 @@ Curated developer productivity tips and reflections.
 > Writing unit tests before implementation reduces bug density by up to 60%.
 
 ---
+
+### 2026-12-22
+> Dependency updates should be done weekly to avoid large, risky version jumps.
+
+---
