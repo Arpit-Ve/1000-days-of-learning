@@ -3269,3 +3269,19 @@ Brainstorming log for future development projects.
 **Priority:** Low
 
 ---
+
+## 2026-12-23 — real-time collaboration tool
+
+**Concept:** Build a real-time collaboration tool with modern tooling.
+
+**Planned Features:**
+- [ ] User authentication & profiles
+- [ ] Responsive mobile-first design
+- [ ] Notification system
+- [ ] Real-time data synchronization
+- [ ] CI/CD pipeline setup
+- [ ] Dark mode support
+
+**Priority:** Low
+
+---
