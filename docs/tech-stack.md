@@ -4237,3 +4237,20 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Worth adopting
 
 ---
+
+## 2026-12-23 — web accessibility standards
+
+**Evaluation:**
+
+✅ Pros:
+- Easy to learn
+- Scalable
+- Good performance
+
+⚠️ Cons:
+- Steep learning curve
+- Limited ecosystem
+
+**Verdict:** Monitor progress
+
+---
