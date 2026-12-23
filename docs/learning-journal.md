@@ -2447,3 +2447,13 @@ _Logged at 06:34 PM_
 - Connected this topic to previous learnings
 
 ---
+
+## 2026-12-24 — OAuth 2.0 flows
+_Logged at 02:03 AM_
+
+- Noted areas that need deeper investigation
+- Identified practical applications for current projects
+- Connected this topic to previous learnings
+- Explored key concepts around OAuth 2.0 flows
+
+---
