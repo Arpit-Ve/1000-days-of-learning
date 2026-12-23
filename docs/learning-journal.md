@@ -2419,3 +2419,11 @@ _Logged at 10:14 AM_
 - Explored key concepts around caching strategies
 
 ---
+
+## 2026-12-23 — TypeScript advanced types
+_Logged at 12:38 PM_
+
+- Noted areas that need deeper investigation
+- Connected this topic to previous learnings
+
+---
