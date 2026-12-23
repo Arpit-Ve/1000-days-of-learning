@@ -3313,3 +3313,18 @@ Brainstorming log for future development projects.
 **Priority:** Medium
 
 ---
+
+## 2026-12-23 — CLI task manager
+
+**Concept:** Build a CLI task manager with modern tooling.
+
+**Planned Features:**
+- [ ] User authentication & profiles
+- [ ] Search functionality
+- [ ] REST API backend
+- [ ] Analytics dashboard
+- [ ] Notification system
+
+**Priority:** Low
+
+---
