@@ -3285,3 +3285,18 @@ Brainstorming log for future development projects.
 **Priority:** Low
 
 ---
+
+## 2026-12-23 — bookmark manager
+
+**Concept:** Build a bookmark manager with modern tooling.
+
+**Planned Features:**
+- [ ] Search functionality
+- [ ] REST API backend
+- [ ] CI/CD pipeline setup
+- [ ] Real-time data synchronization
+- [ ] Dark mode support
+
+**Priority:** Medium
+
+---
