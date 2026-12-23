@@ -3357,3 +3357,16 @@ Brainstorming log for future development projects.
 **Priority:** High
 
 ---
+
+## 2026-12-24 — weather dashboard
+
+**Concept:** Build a weather dashboard with modern tooling.
+
+**Planned Features:**
+- [ ] Database integration
+- [ ] Real-time data synchronization
+- [ ] Performance monitoring
+
+**Priority:** Medium
+
+---
