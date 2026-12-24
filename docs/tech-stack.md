@@ -4254,3 +4254,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Monitor progress
 
 ---
+
+## 2026-12-24 — browser rendering pipeline
+
+**Evaluation:**
+
+✅ Pros:
+- Good performance
+- Scalable
+
+⚠️ Cons:
+- Verbose syntax
+- Complex setup
+
+**Verdict:** Monitor progress
+
+---
