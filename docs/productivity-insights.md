@@ -1104,3 +1104,8 @@ Curated developer productivity tips and reflections.
 > Optimistic UI updates improve perceived performance by 40% in user studies.
 
 ---
+
+### 2026-12-24
+> Using meaningful variable names eliminates the need for most inline comments.
+
+---
