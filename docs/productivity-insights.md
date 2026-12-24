@@ -1114,3 +1114,8 @@ Curated developer productivity tips and reflections.
 > Learning one new tool or language concept per week compounds dramatically over time.
 
 ---
+
+### 2026-12-24
+> Context switching costs approximately 23 minutes of recovery time per interruption.
+
+---
