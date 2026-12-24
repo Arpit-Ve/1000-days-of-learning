@@ -3370,3 +3370,17 @@ Brainstorming log for future development projects.
 **Priority:** Medium
 
 ---
+
+## 2026-12-24 — fitness progress tracker
+
+**Concept:** Build a fitness progress tracker with modern tooling.
+
+**Planned Features:**
+- [ ] Analytics dashboard
+- [ ] REST API backend
+- [ ] User authentication & profiles
+- [ ] Export & import features
+
+**Priority:** High
+
+---
