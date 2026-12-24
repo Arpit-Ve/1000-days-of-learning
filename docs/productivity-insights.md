@@ -1124,3 +1124,8 @@ Curated developer productivity tips and reflections.
 > API versioning from day one saves months of backward-compatibility headaches.
 
 ---
+
+### 2026-12-24
+> Dependency updates should be done weekly to avoid large, risky version jumps.
+
+---
