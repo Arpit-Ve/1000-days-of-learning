@@ -4270,3 +4270,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Monitor progress
 
 ---
+
+## 2026-12-24 — CDN optimization
+
+**Evaluation:**
+
+✅ Pros:
+- Well-documented
+- Good performance
+- Scalable
+
+⚠️ Cons:
+- Verbose syntax
+
+**Verdict:** Worth adopting
+
+---
