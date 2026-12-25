@@ -1129,3 +1129,8 @@ Curated developer productivity tips and reflections.
 > Dependency updates should be done weekly to avoid large, risky version jumps.
 
 ---
+
+### 2026-12-25
+> Standing meetings should never exceed 15 minutes for optimal attention retention.
+
+---
