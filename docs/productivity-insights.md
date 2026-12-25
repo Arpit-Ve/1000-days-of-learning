@@ -1134,3 +1134,8 @@ Curated developer productivity tips and reflections.
 > Standing meetings should never exceed 15 minutes for optimal attention retention.
 
 ---
+
+### 2026-12-25
+> Database migrations should always be reversible for safe deployments.
+
+---
