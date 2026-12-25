@@ -4302,3 +4302,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Recommended for side projects
 
 ---
+
+## 2026-12-25 — infrastructure as code
+
+**Evaluation:**
+
+✅ Pros:
+- Easy to learn
+- Scalable
+- Good performance
+
+⚠️ Cons:
+- Steep learning curve
+
+**Verdict:** Monitor progress
+
+---
