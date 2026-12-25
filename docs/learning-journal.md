@@ -2457,3 +2457,13 @@ _Logged at 02:03 AM_
 - Explored key concepts around OAuth 2.0 flows
 
 ---
+
+## 2026-12-25 — code review guidelines
+_Logged at 04:59 PM_
+
+- Connected this topic to previous learnings
+- Noted areas that need deeper investigation
+- Identified practical applications for current projects
+- Explored key concepts around code review guidelines
+
+---
