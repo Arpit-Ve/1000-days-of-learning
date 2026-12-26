@@ -4350,3 +4350,18 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Worth adopting
 
 ---
+
+## 2026-12-26 — CI/CD pipelines
+
+**Evaluation:**
+
+✅ Pros:
+- Active community
+- Well-documented
+
+⚠️ Cons:
+- Heavy bundle size
+
+**Verdict:** Worth adopting
+
+---
