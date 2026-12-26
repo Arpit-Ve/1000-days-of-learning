@@ -2494,3 +2494,11 @@ _Logged at 02:33 AM_
 - Identified practical applications for current projects
 
 ---
+
+## 2026-12-26 — OAuth 2.0 flows
+_Logged at 01:41 PM_
+
+- Explored key concepts around OAuth 2.0 flows
+- Connected this topic to previous learnings
+
+---
