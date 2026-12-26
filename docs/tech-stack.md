@@ -4318,3 +4318,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Monitor progress
 
 ---
+
+## 2026-12-26 — data serialization formats
+
+**Evaluation:**
+
+✅ Pros:
+- Well-documented
+- Scalable
+
+⚠️ Cons:
+- Steep learning curve
+- Limited ecosystem
+
+**Verdict:** Worth adopting
+
+---
