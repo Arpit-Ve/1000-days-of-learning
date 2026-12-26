@@ -4380,3 +4380,18 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Worth adopting
 
 ---
+
+## 2026-12-26 — OAuth 2.0 flows
+
+**Evaluation:**
+
+✅ Pros:
+- Well-documented
+- Active community
+
+⚠️ Cons:
+- Limited ecosystem
+
+**Verdict:** Use cautiously
+
+---
