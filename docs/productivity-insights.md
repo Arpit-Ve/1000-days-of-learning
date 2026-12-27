@@ -1184,3 +1184,8 @@ Curated developer productivity tips and reflections.
 > API versioning from day one saves months of backward-compatibility headaches.
 
 ---
+
+### 2026-12-27
+> Code reviews done within 24 hours have 40% fewer follow-up iterations.
+
+---
