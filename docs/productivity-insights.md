@@ -1164,3 +1164,8 @@ Curated developer productivity tips and reflections.
 > Database migrations should always be reversible for safe deployments.
 
 ---
+
+### 2026-12-27
+> Writing unit tests before implementation reduces bug density by up to 60%.
+
+---
