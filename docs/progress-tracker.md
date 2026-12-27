@@ -3704,3 +3704,13 @@ Tracking learning progress and project milestones.
 | DevOps & Infrastructure | ███████████████░░░░░ | 75% |
 
 ---
+
+## Weekly Check-in — 2026-12-27
+
+| Area | Progress | % |
+|------|----------|---|
+| Testing & QA | ███████████░░░░░░░░░ | 56% |
+| System Design | ██████████████░░░░░░ | 72% |
+| DevOps & Infrastructure | █████████░░░░░░░░░░░ | 44% |
+
+---
