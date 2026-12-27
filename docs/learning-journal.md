@@ -2527,3 +2527,11 @@ _Logged at 09:02 PM_
 - Identified practical applications for current projects
 
 ---
+
+## 2026-12-27 — message queues & event-driven design
+_Logged at 11:46 AM_
+
+- Connected this topic to previous learnings
+- Noted areas that need deeper investigation
+
+---
