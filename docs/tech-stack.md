@@ -4395,3 +4395,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Use cautiously
 
 ---
+
+## 2026-12-27 — microservices architecture
+
+**Evaluation:**
+
+✅ Pros:
+- Scalable
+- Good performance
+
+⚠️ Cons:
+- Limited ecosystem
+- Verbose syntax
+
+**Verdict:** Monitor progress
+
+---
