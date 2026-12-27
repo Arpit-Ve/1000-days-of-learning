@@ -1189,3 +1189,8 @@ Curated developer productivity tips and reflections.
 > Code reviews done within 24 hours have 40% fewer follow-up iterations.
 
 ---
+
+### 2026-12-28
+> The Pomodoro technique (25/5 min cycles) reduces decision fatigue over long days.
+
+---
