@@ -2535,3 +2535,11 @@ _Logged at 11:46 AM_
 - Noted areas that need deeper investigation
 
 ---
+
+## 2026-12-28 — CDN optimization
+_Logged at 12:55 PM_
+
+- Connected this topic to previous learnings
+- Noted areas that need deeper investigation
+
+---
