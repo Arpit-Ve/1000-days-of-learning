@@ -2589,3 +2589,13 @@ _Logged at 07:55 PM_
 - Explored key concepts around WebSocket real-time communication
 
 ---
+
+## 2026-12-28 — blue-green deployments
+_Logged at 10:30 PM_
+
+- Identified practical applications for current projects
+- Explored key concepts around blue-green deployments
+- Noted areas that need deeper investigation
+- Connected this topic to previous learnings
+
+---
