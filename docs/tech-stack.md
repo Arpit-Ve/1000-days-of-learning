@@ -4458,3 +4458,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Monitor progress
 
 ---
+
+## 2026-12-28 — microservices architecture
+
+**Evaluation:**
+
+✅ Pros:
+- Scalable
+- Well-documented
+
+⚠️ Cons:
+- Verbose syntax
+- Complex setup
+
+**Verdict:** Recommended for side projects
+
+---
