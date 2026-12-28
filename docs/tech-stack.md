@@ -4411,3 +4411,18 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Monitor progress
 
 ---
+
+## 2026-12-28 — A/B testing infrastructure
+
+**Evaluation:**
+
+✅ Pros:
+- Well-documented
+- Easy to learn
+
+⚠️ Cons:
+- Steep learning curve
+
+**Verdict:** Worth adopting
+
+---
