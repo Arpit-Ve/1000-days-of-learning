@@ -3428,3 +3428,18 @@ Brainstorming log for future development projects.
 **Priority:** High
 
 ---
+
+## 2026-12-28 — URL shortener service
+
+**Concept:** Build a URL shortener service with modern tooling.
+
+**Planned Features:**
+- [ ] Search functionality
+- [ ] Real-time data synchronization
+- [ ] Notification system
+- [ ] Analytics dashboard
+- [ ] REST API backend
+
+**Priority:** High
+
+---
