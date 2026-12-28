@@ -4474,3 +4474,20 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Recommended for side projects
 
 ---
+
+## 2026-12-28 — CQRS pattern
+
+**Evaluation:**
+
+✅ Pros:
+- Well-documented
+- Scalable
+- Active community
+
+⚠️ Cons:
+- Steep learning curve
+- Limited ecosystem
+
+**Verdict:** Worth adopting
+
+---
