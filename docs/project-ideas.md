@@ -3443,3 +3443,17 @@ Brainstorming log for future development projects.
 **Priority:** High
 
 ---
+
+## 2026-12-29 — kanban board
+
+**Concept:** Build a kanban board with modern tooling.
+
+**Planned Features:**
+- [ ] User authentication & profiles
+- [ ] REST API backend
+- [ ] CI/CD pipeline setup
+- [ ] Export & import features
+
+**Priority:** Medium
+
+---
