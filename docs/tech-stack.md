@@ -4491,3 +4491,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Worth adopting
 
 ---
+
+## 2026-12-29 — microservices architecture
+
+**Evaluation:**
+
+✅ Pros:
+- Easy to learn
+- Good performance
+- Scalable
+
+⚠️ Cons:
+- Steep learning curve
+
+**Verdict:** Monitor progress
+
+---
