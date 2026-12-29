@@ -1224,3 +1224,8 @@ Curated developer productivity tips and reflections.
 > Context switching costs approximately 23 minutes of recovery time per interruption.
 
 ---
+
+### 2026-12-29
+> Documentation written during development is 3x more accurate than retrospective docs.
+
+---
