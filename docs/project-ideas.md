@@ -3516,3 +3516,19 @@ Brainstorming log for future development projects.
 **Priority:** High
 
 ---
+
+## 2026-12-30 — URL shortener service
+
+**Concept:** Build a URL shortener service with modern tooling.
+
+**Planned Features:**
+- [ ] Dark mode support
+- [ ] Real-time data synchronization
+- [ ] Responsive mobile-first design
+- [ ] Notification system
+- [ ] REST API backend
+- [ ] Performance monitoring
+
+**Priority:** High
+
+---
