@@ -3502,3 +3502,17 @@ Brainstorming log for future development projects.
 **Priority:** Low
 
 ---
+
+## 2026-12-30 — recipe organizer
+
+**Concept:** Build a recipe organizer with modern tooling.
+
+**Planned Features:**
+- [ ] Export & import features
+- [ ] REST API backend
+- [ ] User authentication & profiles
+- [ ] Search functionality
+
+**Priority:** High
+
+---
