@@ -3471,3 +3471,18 @@ Brainstorming log for future development projects.
 **Priority:** Medium
 
 ---
+
+## 2026-12-30 — time tracking tool
+
+**Concept:** Build a time tracking tool with modern tooling.
+
+**Planned Features:**
+- [ ] CI/CD pipeline setup
+- [ ] Export & import features
+- [ ] REST API backend
+- [ ] Performance monitoring
+- [ ] Analytics dashboard
+
+**Priority:** High
+
+---
