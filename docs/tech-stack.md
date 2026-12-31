@@ -4522,3 +4522,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Use cautiously
 
 ---
+
+## 2026-12-31 — testing strategies
+
+**Evaluation:**
+
+✅ Pros:
+- Scalable
+- Easy to learn
+
+⚠️ Cons:
+- Steep learning curve
+- Limited ecosystem
+
+**Verdict:** Recommended for side projects
+
+---
