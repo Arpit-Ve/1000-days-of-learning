@@ -1244,3 +1244,8 @@ Curated developer productivity tips and reflections.
 > Breaking PRs into smaller chunks leads to faster, more thorough reviews.
 
 ---
+
+### 2026-12-31
+> Load testing before launch prevents embarrassing production outages.
+
+---
