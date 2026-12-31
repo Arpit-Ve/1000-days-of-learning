@@ -1249,3 +1249,8 @@ Curated developer productivity tips and reflections.
 > Load testing before launch prevents embarrassing production outages.
 
 ---
+
+### 2026-12-31
+> Regular refactoring prevents technical debt accumulation — allocate 20% time weekly.
+
+---
