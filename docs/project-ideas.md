@@ -3547,3 +3547,19 @@ Brainstorming log for future development projects.
 **Priority:** High
 
 ---
+
+## 2026-12-31 — personal finance tracker
+
+**Concept:** Build a personal finance tracker with modern tooling.
+
+**Planned Features:**
+- [ ] User authentication & profiles
+- [ ] Search functionality
+- [ ] Notification system
+- [ ] REST API backend
+- [ ] Responsive mobile-first design
+- [ ] Database integration
+
+**Priority:** Low
+
+---
