@@ -1,17 +1,13 @@
 {
-  "generated": "2026-12-31T13:11:58.106Z",
-  "totalEntries": 1428,
+  "generated": "2026-12-31T13:12:01.456Z",
+  "totalEntries": 1429,
   "topicsExplored": [
     "system design patterns",
     "microservices architecture",
     "database optimization",
     "API design best practices",
     "authentication & authorization",
-    "CI/CD pipelines",
-    "containerization with Docker",
-    "Kubernetes orchestration",
-    "serverless computing",
-    "GraphQL vs REST"
+    "CI/CD pipelines"
   ],
   "activeDays": 89,
   "lastUpdate": "2026-12-31",
