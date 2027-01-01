@@ -1254,3 +1254,8 @@ Curated developer productivity tips and reflections.
 > Regular refactoring prevents technical debt accumulation — allocate 20% time weekly.
 
 ---
+
+### 2027-01-01
+> Keeping functions under 20 lines improves readability and testability.
+
+---
