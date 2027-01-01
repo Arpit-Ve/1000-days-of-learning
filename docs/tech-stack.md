@@ -4538,3 +4538,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Recommended for side projects
 
 ---
+
+## 2027-01-01 — design patterns in JavaScript
+
+**Evaluation:**
+
+✅ Pros:
+- Easy to learn
+- Active community
+
+⚠️ Cons:
+- Complex setup
+- Verbose syntax
+
+**Verdict:** Worth adopting
+
+---
