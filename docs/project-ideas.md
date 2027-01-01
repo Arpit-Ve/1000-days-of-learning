@@ -3618,3 +3618,16 @@ Brainstorming log for future development projects.
 **Priority:** High
 
 ---
+
+## 2027-01-01 — personal finance tracker
+
+**Concept:** Build a personal finance tracker with modern tooling.
+
+**Planned Features:**
+- [ ] Real-time data synchronization
+- [ ] Performance monitoring
+- [ ] Responsive mobile-first design
+
+**Priority:** High
+
+---
