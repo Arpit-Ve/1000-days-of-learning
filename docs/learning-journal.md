@@ -2635,3 +2635,11 @@ _Logged at 01:34 PM_
 - Explored key concepts around system design patterns
 
 ---
+
+## 2027-01-01 — distributed tracing
+_Logged at 02:42 PM_
+
+- Noted areas that need deeper investigation
+- Connected this topic to previous learnings
+
+---
