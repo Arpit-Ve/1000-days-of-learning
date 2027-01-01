@@ -3604,3 +3604,17 @@ Brainstorming log for future development projects.
 **Priority:** Medium
 
 ---
+
+## 2027-01-01 — URL shortener service
+
+**Concept:** Build a URL shortener service with modern tooling.
+
+**Planned Features:**
+- [ ] Real-time data synchronization
+- [ ] Responsive mobile-first design
+- [ ] CI/CD pipeline setup
+- [ ] User authentication & profiles
+
+**Priority:** High
+
+---
