@@ -3563,3 +3563,16 @@ Brainstorming log for future development projects.
 **Priority:** Low
 
 ---
+
+## 2027-01-01 — code snippet manager
+
+**Concept:** Build a code snippet manager with modern tooling.
+
+**Planned Features:**
+- [ ] REST API backend
+- [ ] Real-time data synchronization
+- [ ] Responsive mobile-first design
+
+**Priority:** Low
+
+---
