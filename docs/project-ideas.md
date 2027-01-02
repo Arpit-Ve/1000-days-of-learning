@@ -3675,3 +3675,18 @@ Brainstorming log for future development projects.
 **Priority:** Low
 
 ---
+
+## 2027-01-02 — RSS feed aggregator
+
+**Concept:** Build a RSS feed aggregator with modern tooling.
+
+**Planned Features:**
+- [ ] Responsive mobile-first design
+- [ ] Dark mode support
+- [ ] Analytics dashboard
+- [ ] Performance monitoring
+- [ ] CI/CD pipeline setup
+
+**Priority:** Medium
+
+---
