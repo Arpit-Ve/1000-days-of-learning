@@ -3690,3 +3690,16 @@ Brainstorming log for future development projects.
 **Priority:** Medium
 
 ---
+
+## 2027-01-02 — fitness progress tracker
+
+**Concept:** Build a fitness progress tracker with modern tooling.
+
+**Planned Features:**
+- [ ] Responsive mobile-first design
+- [ ] Real-time data synchronization
+- [ ] User authentication & profiles
+
+**Priority:** Low
+
+---
