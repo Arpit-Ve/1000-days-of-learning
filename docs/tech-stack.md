@@ -4554,3 +4554,19 @@ Notes and evaluations of technologies used or explored.
 **Verdict:** Worth adopting
 
 ---
+
+## 2027-01-02 — performance profiling
+
+**Evaluation:**
+
+✅ Pros:
+- Well-documented
+- Easy to learn
+
+⚠️ Cons:
+- Steep learning curve
+- Limited ecosystem
+
+**Verdict:** Use cautiously
+
+---
