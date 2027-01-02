@@ -3662,3 +3662,16 @@ Brainstorming log for future development projects.
 **Priority:** Low
 
 ---
+
+## 2027-01-02 — CLI task manager
+
+**Concept:** Build a CLI task manager with modern tooling.
+
+**Planned Features:**
+- [ ] REST API backend
+- [ ] Export & import features
+- [ ] Analytics dashboard
+
+**Priority:** Low
+
+---
